@@ -30,8 +30,13 @@ PROCEDURE:
 OBSERVATIONS:
 
 REGULATION CHARACTERISTICS:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/41f59135-30e0-4427-a578-a1688b2aa572" />
+
 
 V-I & REGULATION CHARACTERISTICS:
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2c358876-a014-4599-baa1-fbcd2c3fa27e" />
+
 
 PRECAUTIONS:
 
